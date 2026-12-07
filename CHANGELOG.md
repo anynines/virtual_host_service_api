@@ -1,4 +1,11 @@
 # Changelog
+### 0.6.0 -  2026-12-07
+* Merge pull request #13 from anynines/feature/INT-5719-update-rails-and-add-ci
+* update_ruby.-yml
+* Update gem to address CVE
+* Bump ruby version
+* Merge pull request #15 from anynines/feature/INT-6631_Address_CVEs
+
 
 ## 0.5.5
 
